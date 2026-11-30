@@ -1,23 +1,32 @@
-# OpenMal
+# OpenMal API Specs
 
-B2B open-finance platform workspace.
+UAE Open Finance **API specifications** workspace for OpenMal (forked from [Nebras Open Finance api-specs](https://github.com/Nebras-Open-Finance/api-specs), MIT).
 
 ## Contents
 
 | Path | What |
 |---|---|
-| `dist/`, `supporting/` | UAE Open Finance **API specifications** (forked from [Nebras Open Finance api-specs](https://github.com/Nebras-Open-Finance/api-specs), MIT) |
-| `docs/` | OpenMal product strategy, ICP/journeys, GTM, and research |
+| `dist/`, `supporting/` | OpenAPI specs (standards, api-hub, ozone-connect) |
+| `docs/` | OpenMal product strategy, ICP/journeys, GTM, research |
+
+## Sister repos (Open-Mal org)
+
+| Repo | Domain |
+|---|---|
+| [api-specs](https://github.com/Open-Mal/api-specs) | This repo — API contracts |
+| [link](https://github.com/Open-Mal/link) | Applicant bank-consent embed |
+| [core](https://github.com/Open-Mal/core) | Consent, connectors, canonical data |
+| [verify](https://github.com/Open-Mal/verify) | Lender Verify API + webhooks |
+| [console](https://github.com/Open-Mal/console) | Lender admin console |
+| [sandbox](https://github.com/Open-Mal/sandbox) | Test institutions / synthetic PSU |
+| [assure](https://github.com/Open-Mal/assure) | Bank readiness + evidence |
+| [docs](https://github.com/Open-Mal/docs) | Strategy docs home (optional mirror) |
 
 ## Remotes
 
-- `origin` → https://github.com/Open-Mal/OpenMal.git  
+- `origin` → https://github.com/Open-Mal/api-specs.git  
 - `upstream` → https://github.com/Nebras-Open-Finance/api-specs.git  
 
 ## Specs license
 
-Upstream specs are MIT © 2026 Nebras Open Finance. See `LICENSE`. Retain copyright notice when redistributing.
-
-## Product note
-
-OpenMal sells bank-connection plumbing to companies. Advisory ladder (separate): [nrahal.com](https://nrahal.com) — advice only; does not sell OpenMal on bank engagements.
+MIT © 2026 Nebras Open Finance — see `LICENSE`.
