@@ -14,13 +14,15 @@ UAE Open Finance **API specifications** workspace for OpenMal (forked from [Nebr
 | Repo | Domain |
 |---|---|
 | [api-specs](https://github.com/Open-Mal/api-specs) | This repo — API contracts |
-| [link](https://github.com/Open-Mal/link) | Applicant bank-consent embed |
-| [core](https://github.com/Open-Mal/core) | Consent, connectors, canonical data |
-| [verify](https://github.com/Open-Mal/verify) | Lender Verify API + webhooks |
-| [console](https://github.com/Open-Mal/console) | Lender admin console |
-| [sandbox](https://github.com/Open-Mal/sandbox) | Test institutions / synthetic PSU |
-| [assure](https://github.com/Open-Mal/assure) | Bank readiness + evidence |
-| [docs](https://github.com/Open-Mal/docs) | Strategy docs home (optional mirror) |
+| [link](https://github.com/Open-Mal/link) | Applicant Link API — `openapi/openapi.yaml` |
+| [core](https://github.com/Open-Mal/core) | Core platform API — `openapi/openapi.yaml` |
+| [verify](https://github.com/Open-Mal/verify) | Lender Verify API — `openapi/openapi.yaml` |
+| [console](https://github.com/Open-Mal/console) | Lender Console API — `openapi/openapi.yaml` |
+| [sandbox](https://github.com/Open-Mal/sandbox) | Sandbox control API — `openapi/openapi.yaml` |
+| [assure](https://github.com/Open-Mal/assure) | Assure API — `openapi/openapi.yaml` |
+| [docs](https://github.com/Open-Mal/docs) | Strategy docs home (private) |
+
+Local clones of app OpenAPI scaffolds: `/Users/nrahal/@code/OpenMal-apps/`.
 
 ## Remotes
 
